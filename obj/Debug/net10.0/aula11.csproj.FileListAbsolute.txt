@@ -1,0 +1,14 @@
+C:\Users\Power\aula11\bin\Debug\net10.0\aula11.exe
+C:\Users\Power\aula11\bin\Debug\net10.0\aula11.dll
+C:\Users\Power\aula11\obj\Debug\net10.0\aula11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Power\aula11\obj\Debug\net10.0\aula11.AssemblyInfoInputs.cache
+C:\Users\Power\aula11\obj\Debug\net10.0\aula11.AssemblyInfo.cs
+C:\Users\Power\aula11\obj\Debug\net10.0\aula11.csproj.CoreCompileInputs.cache
+C:\Users\Power\aula11\obj\Debug\net10.0\aula11.dll
+C:\Users\Power\aula11\obj\Debug\net10.0\refint\aula11.dll
+C:\Users\Power\aula11\obj\Debug\net10.0\aula11.pdb
+C:\Users\Power\aula11\bin\Debug\net10.0\aula11.deps.json
+C:\Users\Power\aula11\bin\Debug\net10.0\aula11.runtimeconfig.json
+C:\Users\Power\aula11\bin\Debug\net10.0\aula11.pdb
+C:\Users\Power\aula11\obj\Debug\net10.0\aula11.genruntimeconfig.cache
+C:\Users\Power\aula11\obj\Debug\net10.0\ref\aula11.dll
